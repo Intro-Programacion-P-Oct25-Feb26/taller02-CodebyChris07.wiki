@@ -136,3 +136,16 @@ git push
 
 25. Verificar la integración del Cambio
 
+<img width="742" height="221" alt="image" src="https://github.com/user-attachments/assets/0e584927-50eb-47a9-aa61-8d9df3173b64" />
+
+<img width="733" height="342" alt="image" src="https://github.com/user-attachments/assets/06e10168-bcfb-4ebe-9139-c4a6b2e1fda2" />
+
+<img width="740" height="293" alt="image" src="https://github.com/user-attachments/assets/57cae102-773b-4e27-86ca-a0cb6f5cb18a" />
+
+<img width="724" height="222" alt="image" src="https://github.com/user-attachments/assets/aff977fc-d197-4e1e-b56c-304d3f9c4694" />
+
+<img width="733" height="260" alt="image" src="https://github.com/user-attachments/assets/82b36096-809f-4364-add3-68eb6e0ff950" />
+
+<img width="1895" height="802" alt="image" src="https://github.com/user-attachments/assets/683ead55-86c0-4606-af23-985d26da3413" />
+
+<img width="1904" height="781" alt="image" src="https://github.com/user-attachments/assets/c0ced9b3-de63-4537-8477-624d05d509f2" />
